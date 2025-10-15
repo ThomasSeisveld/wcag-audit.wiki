@@ -17,7 +17,6 @@
 - HTML gevalideerd en <html lang=""> correct.
 - Elke pagina heeft een unieke titel.
 - maakt gebruik van veel divs. 
-- geen header tag gebruikt.
 
 ## 3. Toetsenbordnavigatie
 - Alle interactieve elementen hebben een zichtbaar focus-effect.
