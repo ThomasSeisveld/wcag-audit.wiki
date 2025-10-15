@@ -8,29 +8,29 @@ lighthouse test:
 
 
 
-1. Content
+## 1. Content
 - Gebruik duidelijke, eenvoudige taal.
 - Vermijd jargon en beeldspraak.
 
 
-2. Code & Structuur
+## 2. Code & Structuur
 - HTML gevalideerd en <html lang=""> correct.
 - Elke pagina heeft een unieke titel.
 - maakt gebruik van veel divs. 
 - geen header tag gebruikt.
 
-3. Toetsenbordnavigatie
+## 3. Toetsenbordnavigatie
 - Alle interactieve elementen hebben een zichtbaar focus-effect.
 - Focusvolgorde klopt met de visuele structuur.
 - Geen verborgen focusbare elementen.
 
-4. Afbeeldingen
+## 4. Afbeeldingen
 - Alle afbeeldingen hebben een juiste alt-tekst.
 
 5. Koppen & Lijsten
 - Gebruik lijst-elementen (<ul>, <ol>, <dl>) voor opsommingen.
 
-6. Interactie & Links
+## 6. Interactie & Links
 - Gebruik <a> voor links, <button> voor acties.
 - Links duidelijk herkenbaar, focus-states aanwezig.
 - Voeg een zichtbare skip-link toe.
@@ -38,14 +38,14 @@ lighthouse test:
 7. Tabellen & Formulieren
 - geen tabellen gevonden
 
-8. Media
+## 8. Media
 - Geen autoplay.
 
 
-9. Vormgeving & Animatie
+## 9. Vormgeving & Animatie
 - Eenvoudige, consistente layout.
 - Tekst leesbaar bij 200% zoom.
 
-10. Contrast & Mobiel
+## 10. Contrast & Mobiel
 - Werkt in elke schermstand, zonder horizontaal scrollen.
 - Voldoende ruimte tussen knoppen
