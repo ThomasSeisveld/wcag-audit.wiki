@@ -27,7 +27,7 @@ lighthouse test:
 ## 4. Afbeeldingen
 - Alle afbeeldingen hebben een juiste alt-tekst.
 
-5. Koppen & Lijsten
+## 5. Koppen & Lijsten
 - Gebruik lijst-elementen (<ul>, <ol>, <dl>) voor opsommingen.
 
 ## 6. Interactie & Links
@@ -35,7 +35,7 @@ lighthouse test:
 - Links duidelijk herkenbaar, focus-states aanwezig.
 - Voeg een zichtbare skip-link toe.
 
-7. Tabellen & Formulieren
+## 7. Tabellen & Formulieren
 - geen tabellen gevonden
 
 ## 8. Media
